@@ -1,0 +1,709 @@
+[
+  {
+    "stateSlug": "andhra-pradesh",
+    "name": "Visakhapatnam",
+    "slug": "visakhapatnam",
+    "description": "A beautiful coastal city known for beaches and scenic hills.",
+    "image": "/images/cities/visakhapatnam.jpg"
+  },
+  {
+    "stateSlug": "andhra-pradesh",
+    "name": "Tirupati",
+    "slug": "tirupati",
+    "description": "World-famous pilgrimage destination home to Tirumala Temple.",
+    "image": "/images/cities/tirupati.jpg"
+  },
+  {
+    "stateSlug": "andhra-pradesh",
+    "name": "Vijayawada",
+    "slug": "vijayawada",
+    "description": "Known for Kanaka Durga Temple and Krishna River.",
+    "image": "/images/cities/vijayawada.jpg"
+  },
+
+  {
+    "stateSlug": "arunachal-pradesh",
+    "name": "Itanagar",
+    "slug": "itanagar",
+    "description": "Capital city surrounded by hills and forests.",
+    "image": "/images/cities/itanagar.jpg"
+  },
+  {
+    "stateSlug": "arunachal-pradesh",
+    "name": "Tawang",
+    "slug": "tawang",
+    "description": "Known for Tawang Monastery and breathtaking Himalayan views.",
+    "image": "/images/cities/tawang.jpg"
+  },
+  {
+    "stateSlug": "arunachal-pradesh",
+    "name": "Ziro",
+    "slug": "ziro",
+    "description": "Beautiful valley famous for landscapes and tribal culture.",
+    "image": "/images/cities/ziro.jpg"
+  },
+
+  {
+    "stateSlug": "assam",
+    "name": "Guwahati",
+    "slug": "guwahati",
+    "description": "Gateway to Northeast India and home to Kamakhya Temple.",
+    "image": "/images/cities/guwahati.jpg"
+  },
+  {
+    "stateSlug": "assam",
+    "name": "Kaziranga",
+    "slug": "kaziranga",
+    "description": "Known worldwide for Kaziranga National Park.",
+    "image": "/images/cities/kaziranga.jpg"
+  },
+  {
+    "stateSlug": "assam",
+    "name": "Jorhat",
+    "slug": "jorhat",
+    "description": "Famous for tea gardens and Assamese culture.",
+    "image": "/images/cities/jorhat.jpg"
+  },
+
+  {
+    "stateSlug": "bihar",
+    "name": "Patna",
+    "slug": "patna",
+    "description": "Historic capital situated on the banks of the Ganges.",
+    "image": "/images/cities/patna.jpg"
+  },
+  {
+    "stateSlug": "bihar",
+    "name": "Bodh Gaya",
+    "slug": "bodh-gaya",
+    "description": "UNESCO World Heritage Site where Buddha attained enlightenment.",
+    "image": "/images/cities/bodh-gaya.jpg"
+  },
+  {
+    "stateSlug": "bihar",
+    "name": "Nalanda",
+    "slug": "nalanda",
+    "description": "Home to the ruins of the ancient Nalanda University.",
+    "image": "/images/cities/nalanda.jpg"
+  },
+
+  {
+    "stateSlug": "chhattisgarh",
+    "name": "Raipur",
+    "slug": "raipur",
+    "description": "Capital city known for lakes and temples.",
+    "image": "/images/cities/raipur.jpg"
+  },
+  {
+    "stateSlug": "chhattisgarh",
+    "name": "Jagdalpur",
+    "slug": "jagdalpur",
+    "description": "Gateway to Bastar and Chitrakote Waterfalls.",
+    "image": "/images/cities/jagdalpur.jpg"
+  },
+  {
+    "stateSlug": "chhattisgarh",
+    "name": "Bilaspur",
+    "slug": "bilaspur",
+    "description": "Known for historical temples and wildlife attractions.",
+    "image": "/images/cities/bilaspur.jpg"
+  },
+
+  {
+    "stateSlug": "goa",
+    "name": "Panaji",
+    "slug": "panaji",
+    "description": "Capital city with Portuguese architecture and riverfront views.",
+    "image": "/images/cities/panaji.jpg"
+  },
+  {
+    "stateSlug": "goa",
+    "name": "Margao",
+    "slug": "margao",
+    "description": "A vibrant commercial city with colonial heritage.",
+    "image": "/images/cities/margao.jpg"
+  },
+  {
+    "stateSlug": "goa",
+    "name": "Vasco da Gama",
+    "slug": "vasco-da-gama",
+    "description": "Popular port city near Goa International Airport.",
+    "image": "/images/cities/vasco-da-gama.jpg"
+  },
+
+  {
+    "stateSlug": "gujarat",
+    "name": "Ahmedabad",
+    "slug": "ahmedabad",
+    "description": "India's first UNESCO World Heritage City.",
+    "image": "/images/cities/ahmedabad.jpg"
+  },
+  {
+    "stateSlug": "gujarat",
+    "name": "Vadodara",
+    "slug": "vadodara",
+    "description": "Known for royal palaces and museums.",
+    "image": "/images/cities/vadodara.jpg"
+  },
+  {
+    "stateSlug": "gujarat",
+    "name": "Dwarka",
+    "slug": "dwarka",
+    "description": "One of India's holiest pilgrimage destinations.",
+    "image": "/images/cities/dwarka.jpg"
+  },
+
+  {
+    "stateSlug": "haryana",
+    "name": "Gurugram",
+    "slug": "gurugram",
+    "description": "Modern city with business hubs and entertainment.",
+    "image": "/images/cities/gurugram.jpg"
+  },
+  {
+    "stateSlug": "haryana",
+    "name": "Kurukshetra",
+    "slug": "kurukshetra",
+    "description": "Historic city associated with the Mahabharata.",
+    "image": "/images/cities/kurukshetra.jpg"
+  },
+  {
+    "stateSlug": "haryana",
+    "name": "Panipat",
+    "slug": "panipat",
+    "description": "Known for its historic battles and textile industry.",
+    "image": "/images/cities/panipat.jpg"
+  },
+
+  {
+    "stateSlug": "himachal-pradesh",
+    "name": "Shimla",
+    "slug": "shimla",
+    "description": "Popular hill station known for colonial architecture and scenic beauty.",
+    "image": "/images/cities/shimla.jpg"
+  },
+  {
+    "stateSlug": "himachal-pradesh",
+    "name": "Manali",
+    "slug": "manali",
+    "description": "Adventure destination famous for snow-capped mountains and valleys.",
+    "image": "/images/cities/manali.jpg"
+  },
+  {
+    "stateSlug": "himachal-pradesh",
+    "name": "Dharamshala",
+    "slug": "dharamshala",
+    "description": "Known for Tibetan culture and beautiful mountain landscapes.",
+    "image": "/images/cities/dharamshala.jpg"
+  },
+
+  {
+    "stateSlug": "jharkhand",
+    "name": "Ranchi",
+    "slug": "ranchi",
+    "description": "City of waterfalls and lush greenery.",
+    "image": "/images/cities/ranchi.jpg"
+  },
+  {
+    "stateSlug": "jharkhand",
+    "name": "Deoghar",
+    "slug": "deoghar",
+    "description": "One of India's most important pilgrimage destinations.",
+    "image": "/images/cities/deoghar.jpg"
+  },
+  {
+    "stateSlug": "jharkhand",
+    "name": "Jamshedpur",
+    "slug": "jamshedpur",
+    "description": "India's first planned industrial city.",
+    "image": "/images/cities/jamshedpur.jpg"
+  },
+
+  {
+    "stateSlug": "karnataka",
+    "name": "Bengaluru",
+    "slug": "bengaluru",
+    "description": "India's Silicon Valley with parks and vibrant culture.",
+    "image": "/images/cities/bengaluru.jpg"
+  },
+  {
+    "stateSlug": "karnataka",
+    "name": "Mysuru",
+    "slug": "mysuru",
+    "description": "Famous for Mysore Palace and Dasara celebrations.",
+    "image": "/images/cities/mysuru.jpg"
+  },
+  {
+    "stateSlug": "karnataka",
+    "name": "Hampi",
+    "slug": "hampi",
+    "description": "UNESCO World Heritage Site with magnificent ruins.",
+    "image": "/images/cities/hampi.jpg"
+  },
+
+  {
+    "stateSlug": "kerala",
+    "name": "Kochi",
+    "slug": "kochi",
+    "description": "Historic port city known for Chinese fishing nets.",
+    "image": "/images/cities/kochi.jpg"
+  },
+  {
+    "stateSlug": "kerala",
+    "name": "Munnar",
+    "slug": "munnar",
+    "description": "Beautiful hill station famous for tea plantations.",
+    "image": "/images/cities/munnar.jpg"
+  },
+  {
+    "stateSlug": "kerala",
+    "name": "Alappuzha",
+    "slug": "alappuzha",
+    "description": "Popular for backwaters and houseboat cruises.",
+    "image": "/images/cities/alappuzha.jpg"
+  },
+
+  {
+    "stateSlug": "madhya-pradesh",
+    "name": "Bhopal",
+    "slug": "bhopal",
+    "description": "City of Lakes with rich historical heritage.",
+    "image": "/images/cities/bhopal.jpg"
+  },
+  {
+    "stateSlug": "madhya-pradesh",
+    "name": "Indore",
+    "slug": "indore",
+    "description": "Known for food, cleanliness, and historic monuments.",
+    "image": "/images/cities/indore.jpg"
+  },
+  {
+    "stateSlug": "madhya-pradesh",
+    "name": "Khajuraho",
+    "slug": "khajuraho",
+    "description": "UNESCO World Heritage Site famous for ancient temples.",
+    "image": "/images/cities/khajuraho.jpg"
+  },
+
+  {
+    "stateSlug": "maharashtra",
+    "name": "Mumbai",
+    "slug": "mumbai",
+    "description": "India's financial capital with iconic landmarks.",
+    "image": "/images/cities/mumbai.jpg"
+  },
+  {
+    "stateSlug": "maharashtra",
+    "name": "Pune",
+    "slug": "pune",
+    "description": "Cultural capital known for forts and educational institutions.",
+    "image": "/images/cities/pune.jpg"
+  },
+  {
+    "stateSlug": "maharashtra",
+    "name": "Nashik",
+    "slug": "nashik",
+    "description": "Famous for vineyards and the Kumbh Mela.",
+    "image": "/images/cities/nashik.jpg"
+  },
+
+  {
+    "stateSlug": "manipur",
+    "name": "Imphal",
+    "slug": "imphal",
+    "description": "Known for Loktak Lake and rich cultural heritage.",
+    "image": "/images/cities/imphal.jpg"
+  },
+  {
+    "stateSlug": "manipur",
+    "name": "Moirang",
+    "slug": "moirang",
+    "description": "Historic town near Loktak Lake.",
+    "image": "/images/cities/moirang.jpg"
+  },
+  {
+    "stateSlug": "manipur",
+    "name": "Ukhrul",
+    "slug": "ukhrul",
+    "description": "Scenic hill town famous for Shirui Lily.",
+    "image": "/images/cities/ukhrul.jpg"
+  },
+
+  {
+    "stateSlug": "meghalaya",
+    "name": "Shillong",
+    "slug": "shillong",
+    "description": "Scotland of the East with pleasant weather.",
+    "image": "/images/cities/shillong.jpg"
+  },
+  {
+    "stateSlug": "meghalaya",
+    "name": "Cherrapunji",
+    "slug": "cherrapunji",
+    "description": "Known for waterfalls and living root bridges.",
+    "image": "/images/cities/cherrapunji.jpg"
+  },
+  {
+    "stateSlug": "meghalaya",
+    "name": "Mawlynnong",
+    "slug": "mawlynnong",
+    "description": "Recognized as one of Asia's cleanest villages.",
+    "image": "/images/cities/mawlynnong.jpg"
+  },
+
+  {
+    "stateSlug": "mizoram",
+    "name": "Aizawl",
+    "slug": "aizawl",
+    "description": "Capital city known for beautiful hills and vibrant Mizo culture.",
+    "image": "/images/cities/aizawl.jpg"
+  },
+  {
+    "stateSlug": "mizoram",
+    "name": "Lunglei",
+    "slug": "lunglei",
+    "description": "Scenic hill town famous for natural beauty.",
+    "image": "/images/cities/lunglei.jpg"
+  },
+  {
+    "stateSlug": "mizoram",
+    "name": "Champhai",
+    "slug": "champhai",
+    "description": "Picturesque town near the Myanmar border.",
+    "image": "/images/cities/champhai.jpg"
+  },
+
+  {
+    "stateSlug": "nagaland",
+    "name": "Kohima",
+    "slug": "kohima",
+    "description": "Capital city famous for Hornbill Festival and World War II history.",
+    "image": "/images/cities/kohima.jpg"
+  },
+  {
+    "stateSlug": "nagaland",
+    "name": "Dimapur",
+    "slug": "dimapur",
+    "description": "Commercial hub and gateway to Nagaland.",
+    "image": "/images/cities/dimapur.jpg"
+  },
+  {
+    "stateSlug": "nagaland",
+    "name": "Mon",
+    "slug": "mon",
+    "description": "Known for the traditional Konyak tribe.",
+    "image": "/images/cities/mon.jpg"
+  },
+
+  {
+    "stateSlug": "odisha",
+    "name": "Bhubaneswar",
+    "slug": "bhubaneswar",
+    "description": "Temple City of India with rich cultural heritage.",
+    "image": "/images/cities/bhubaneswar.jpg"
+  },
+  {
+    "stateSlug": "odisha",
+    "name": "Puri",
+    "slug": "puri",
+    "description": "Home to the famous Jagannath Temple and Golden Beach.",
+    "image": "/images/cities/puri.jpg"
+  },
+  {
+    "stateSlug": "odisha",
+    "name": "Konark",
+    "slug": "konark",
+    "description": "Known for the UNESCO-listed Sun Temple.",
+    "image": "/images/cities/konark.jpg"
+  },
+
+  {
+    "stateSlug": "punjab",
+    "name": "Amritsar",
+    "slug": "amritsar",
+    "description": "Home to the Golden Temple and rich Sikh heritage.",
+    "image": "/images/cities/amritsar.jpg"
+  },
+  {
+    "stateSlug": "punjab",
+    "name": "Ludhiana",
+    "slug": "ludhiana",
+    "description": "Punjab's largest city and industrial center.",
+    "image": "/images/cities/ludhiana.jpg"
+  },
+  {
+    "stateSlug": "punjab",
+    "name": "Patiala",
+    "slug": "patiala",
+    "description": "Known for royal palaces and traditional culture.",
+    "image": "/images/cities/patiala.jpg"
+  },
+
+  {
+    "stateSlug": "rajasthan",
+    "name": "Jaipur",
+    "slug": "jaipur",
+    "description": "The Pink City famous for forts and palaces.",
+    "image": "/images/cities/jaipur.jpg"
+  },
+  {
+    "stateSlug": "rajasthan",
+    "name": "Udaipur",
+    "slug": "udaipur",
+    "description": "City of Lakes known for royal architecture.",
+    "image": "/images/cities/udaipur.jpg"
+  },
+  {
+    "stateSlug": "rajasthan",
+    "name": "Jaisalmer",
+    "slug": "jaisalmer",
+    "description": "Golden City famous for desert tourism.",
+    "image": "/images/cities/jaisalmer.jpg"
+  },
+
+  {
+    "stateSlug": "sikkim",
+    "name": "Gangtok",
+    "slug": "gangtok",
+    "description": "Beautiful Himalayan capital with monasteries and viewpoints.",
+    "image": "/images/cities/gangtok.jpg"
+  },
+  {
+    "stateSlug": "sikkim",
+    "name": "Pelling",
+    "slug": "pelling",
+    "description": "Popular for Kanchenjunga views and monasteries.",
+    "image": "/images/cities/pelling.jpg"
+  },
+  {
+    "stateSlug": "sikkim",
+    "name": "Namchi",
+    "slug": "namchi",
+    "description": "Known for giant religious statues and peaceful surroundings.",
+    "image": "/images/cities/namchi.jpg"
+  },
+
+  {
+    "stateSlug": "tamil-nadu",
+    "name": "Chennai",
+    "slug": "chennai",
+    "description": "Capital city famous for Marina Beach and temples.",
+    "image": "/images/cities/chennai.jpg"
+  },
+  {
+    "stateSlug": "tamil-nadu",
+    "name": "Madurai",
+    "slug": "madurai",
+    "description": "Ancient city home to the Meenakshi Temple.",
+    "image": "/images/cities/madurai.jpg"
+  },
+  {
+    "stateSlug": "tamil-nadu",
+    "name": "Ooty",
+    "slug": "ooty",
+    "description": "Popular hill station in the Nilgiri Hills.",
+    "image": "/images/cities/ooty.jpg"
+  },
+
+  {
+    "stateSlug": "telangana",
+    "name": "Hyderabad",
+    "slug": "hyderabad",
+    "description": "Known for Charminar, Golconda Fort, and world-famous biryani.",
+    "image": "/images/cities/hyderabad.jpg"
+  },
+  {
+    "stateSlug": "telangana",
+    "name": "Warangal",
+    "slug": "warangal",
+    "description": "Historic city with Kakatiya-era monuments.",
+    "image": "/images/cities/warangal.jpg"
+  },
+  {
+    "stateSlug": "telangana",
+    "name": "Nizamabad",
+    "slug": "nizamabad",
+    "description": "Known for temples, forts, and scenic landscapes.",
+    "image": "/images/cities/nizamabad.jpg"
+  },
+
+  {
+    "stateSlug": "tripura",
+    "name": "Agartala",
+    "slug": "agartala",
+    "description": "Capital city known for Ujjayanta Palace and rich cultural heritage.",
+    "image": "/images/cities/agartala.jpg"
+  },
+  {
+    "stateSlug": "tripura",
+    "name": "Unakoti",
+    "slug": "unakoti",
+    "description": "Famous for its ancient rock carvings and sculptures.",
+    "image": "/images/cities/unakoti.jpg"
+  },
+  {
+    "stateSlug": "tripura",
+    "name": "Udaipur",
+    "slug": "udaipur-tripura",
+    "description": "Known for Tripura Sundari Temple and beautiful lakes.",
+    "image": "/images/cities/udaipur-tripura.jpg"
+  },
+
+  {
+    "stateSlug": "uttar-pradesh",
+    "name": "Agra",
+    "slug": "agra",
+    "description": "Home to the iconic Taj Mahal.",
+    "image": "/images/cities/agra.jpg"
+  },
+  {
+    "stateSlug": "uttar-pradesh",
+    "name": "Varanasi",
+    "slug": "varanasi",
+    "description": "One of the world's oldest living cities on the Ganges.",
+    "image": "/images/cities/varanasi.jpg"
+  },
+  {
+    "stateSlug": "uttar-pradesh",
+    "name": "Lucknow",
+    "slug": "lucknow",
+    "description": "City of Nawabs known for architecture and cuisine.",
+    "image": "/images/cities/lucknow.jpg"
+  },
+
+  {
+    "stateSlug": "uttarakhand",
+    "name": "Dehradun",
+    "slug": "dehradun",
+    "description": "Gateway to the Himalayas and capital of Uttarakhand.",
+    "image": "/images/cities/dehradun.jpg"
+  },
+  {
+    "stateSlug": "uttarakhand",
+    "name": "Nainital",
+    "slug": "nainital",
+    "description": "Beautiful hill station centered around Naini Lake.",
+    "image": "/images/cities/nainital.jpg"
+  },
+  {
+    "stateSlug": "uttarakhand",
+    "name": "Rishikesh",
+    "slug": "rishikesh",
+    "description": "World-famous yoga capital and adventure destination.",
+    "image": "/images/cities/rishikesh.jpg"
+  },
+
+  {
+    "stateSlug": "west-bengal",
+    "name": "Kolkata",
+    "slug": "kolkata",
+    "description": "City of Joy famous for colonial heritage and culture.",
+    "image": "/images/cities/kolkata.jpg"
+  },
+  {
+    "stateSlug": "west-bengal",
+    "name": "Darjeeling",
+    "slug": "darjeeling",
+    "description": "Hill station famous for tea gardens and Himalayan Railway.",
+    "image": "/images/cities/darjeeling.jpg"
+  },
+  {
+    "stateSlug": "west-bengal",
+    "name": "Siliguri",
+    "slug": "siliguri",
+    "description": "Gateway to Northeast India and the Himalayas.",
+    "image": "/images/cities/siliguri.jpg"
+  },
+
+  {
+    "stateSlug": "andaman-and-nicobar-islands",
+    "name": "Port Blair",
+    "slug": "port-blair",
+    "description": "Capital city known for Cellular Jail and island tourism.",
+    "image": "/images/cities/port-blair.jpg"
+  },
+
+  {
+    "stateSlug": "chandigarh",
+    "name": "Chandigarh",
+    "slug": "chandigarh-city",
+    "description": "Planned city famous for Rock Garden and Sukhna Lake.",
+    "image": "/images/cities/chandigarh.jpg"
+  },
+
+  {
+    "stateSlug": "dadra-and-nagar-haveli-and-daman-and-diu",
+    "name": "Daman",
+    "slug": "daman",
+    "description": "Coastal city known for beaches and Portuguese heritage.",
+    "image": "/images/cities/daman.jpg"
+  },
+  {
+    "stateSlug": "dadra-and-nagar-haveli-and-daman-and-diu",
+    "name": "Silvassa",
+    "slug": "silvassa",
+    "description": "Known for tribal culture and lush greenery.",
+    "image": "/images/cities/silvassa.jpg"
+  },
+
+  {
+    "stateSlug": "delhi",
+    "name": "New Delhi",
+    "slug": "new-delhi",
+    "description": "India's capital with iconic monuments and museums.",
+    "image": "/images/cities/new-delhi.jpg"
+  },
+
+  {
+    "stateSlug": "jammu-and-kashmir",
+    "name": "Srinagar",
+    "slug": "srinagar",
+    "description": "Famous for Dal Lake and Mughal Gardens.",
+    "image": "/images/cities/srinagar.jpg"
+  },
+  {
+    "stateSlug": "jammu-and-kashmir",
+    "name": "Gulmarg",
+    "slug": "gulmarg",
+    "description": "Popular skiing destination with breathtaking landscapes.",
+    "image": "/images/cities/gulmarg.jpg"
+  },
+  {
+    "stateSlug": "jammu-and-kashmir",
+    "name": "Pahalgam",
+    "slug": "pahalgam",
+    "description": "Beautiful valley known for rivers and pine forests.",
+    "image": "/images/cities/pahalgam.jpg"
+  },
+
+  {
+    "stateSlug": "ladakh",
+    "name": "Leh",
+    "slug": "leh",
+    "description": "Known for monasteries and high-altitude landscapes.",
+    "image": "/images/cities/leh.jpg"
+  },
+  {
+    "stateSlug": "ladakh",
+    "name": "Kargil",
+    "slug": "kargil",
+    "description": "Historic Himalayan town surrounded by dramatic mountains.",
+    "image": "/images/cities/kargil.jpg"
+  },
+
+  {
+    "stateSlug": "lakshadweep",
+    "name": "Kavaratti",
+    "slug": "kavaratti",
+    "description": "Capital island famous for coral reefs and lagoons.",
+    "image": "/images/cities/kavaratti.jpg"
+  },
+
+  {
+    "stateSlug": "puducherry",
+    "name": "Puducherry",
+    "slug": "puducherry-city",
+    "description": "French colonial town known for beaches and promenades.",
+    "image": "/images/cities/puducherry.jpg"
+  }
+]
