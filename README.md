@@ -153,7 +153,7 @@ Add screenshots here:
 
 ## 👨‍💻 Author
 
-**Aatiq Shaikh**
+**Mohammad Aatique Shaikh**
 
 Software Developer | Data Analyst
 
