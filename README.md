@@ -108,17 +108,37 @@ TravelBharat
 
 ## 📸 Screenshots
 
-Add screenshots here:
+### Home Page
 
-- Home Page
-- States Page
-- State Details
-- City Details
-- Tourist Place Details
-- Categories
-- Search
-- Admin Login
-- Dashboard
+![Home Page](screenshots/home-page.png)
+
+### States Page
+
+![States Page](screenshots/states-page.png)
+
+### City Page
+
+![City Page](screenshots/city-page.png)
+
+### PlaceDetails Page
+
+![PlaceDetails Page](screenshots/placedetails-page.png)
+
+### Search
+
+![Search](screenshots/search-page.png)
+
+### Categories
+
+![Categories](screenshots/categories-page.png)
+
+### Admin Login
+
+![Admin Login](screenshots/admin-login-page.png)
+
+### Admin Dashboard
+
+![Dashboard](screenshots/dashboard-page.png)
 
 ---
 
