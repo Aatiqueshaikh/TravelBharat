@@ -12,7 +12,7 @@ https://exploretravelbharat.netlify.app/
 
 ## 💻 GitHub Repository
 
-https://github.com/Aatiqueshaikh
+https://github.com/Aatiqueshaikh/TravelBharat
 
 ---
 
